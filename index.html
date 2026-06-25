@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clément Mordenti — Portfolio Data & IA</title>
-<meta name="description" content="Portfolio de Clément Mordenti — Développeur Data & Intelligence Artificielle, alternance CEA Grenoble 2025-2026">
-<meta property="og:title" content="Clément Mordenti — Portfolio Data & IA">
-<meta property="og:description" content="3 outils IA/NLP livrés en production au CEA Grenoble — Assistant RAG, RNSR Matcher, Traducteur de requêtes">
+<title>Clément Mordenti - Portfolio Data & IA</title>
+<meta name="description" content="Portfolio de Clément Mordenti - Développeur Data & Intelligence Artificielle, alternance CEA Grenoble 2025-2026">
+<meta property="og:title" content="Clément Mordenti - Portfolio Data & IA">
+<meta property="og:description" content="3 outils IA/NLP livrés en production au CEA Grenoble - Assistant RAG, RNSR Matcher, Traducteur de requêtes">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231C3D6E'/><text x='16' y='22' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='16' fill='white'>CM</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,13 +16,14 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --primary:#1C3D6E;--primary-dark:#0f2440;--primary-light:#4A90D9;
-  --text:#2C3E50;--text-light:#64748b;--text-muted:#94a3b8;
-  --bg:#f8fafc;--bg-alt:#f1f5f9;--white:#ffffff;
-  --assistant:#2E75B6;--rnsr:#1E8449;--traducteur:#D35400;
-  --shadow:0 1px 3px rgba(0,0,0,.06),0 4px 16px rgba(0,0,0,.06);
-  --shadow-lg:0 4px 12px rgba(0,0,0,.08),0 16px 40px rgba(0,0,0,.1);
-  --radius:16px;--radius-sm:10px;
+ --primary:#1C3D6E;--primary-dark:#0f2440;--primary-light:#4A90D9;
+ --text:#2C3E50;--text-light:#64748b;--text-muted:#94a3b8;
+ --bg:#f8fafc;--bg-alt:#f1f5f9;--white:#ffffff;
+ --assistant:#2E75B6;--rnsr:#1E8449;--traducteur:#D35400;
+ --shadow:0 1px 3px rgba(0,0,0,.06),0 4px 16px rgba(0,0,0,.06);
+ --shadow-lg:0 4px 12px rgba(0,0,0,.08),0 16px 40px rgba(0,0,0,.1);
+ --cea-red:#C0392B;--cea-red-light:#E74C3C;
+ --radius:16px;--radius-sm:10px;
 }
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--text);line-height:1.7;background:var(--white)}
@@ -57,10 +58,10 @@ nav.scrolled .nav-toggle{color:var(--primary)}
 .hero h1 span{background:linear-gradient(135deg,#7cb8f7,#4A90D9);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .hero-sub{font-size:clamp(1rem,2vw,1.25rem);color:rgba(255,255,255,.7);font-weight:400;margin-bottom:.5rem}
 .hero-sub2{font-size:.95rem;color:rgba(255,255,255,.45);margin-bottom:2.5rem}
-.hero-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--primary-light);color:var(--white);
+.hero-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--cea-red);color:var(--white);
   padding:.85rem 2rem;border-radius:50px;text-decoration:none;font-weight:600;font-size:.95rem;
-  transition:all .3s;box-shadow:0 4px 20px rgba(74,144,217,.3)}
-.hero-cta:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(74,144,217,.45)}
+  transition:all .3s;box-shadow:0 4px 20px rgba(192,57,43,.3)}
+.hero-cta:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(192,57,43,.45)}
 .hero-ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 .hero-linkedin{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);
   padding:.85rem 1.8rem;border-radius:50px;text-decoration:none;font-weight:500;font-size:.95rem;transition:all .3s}
@@ -207,6 +208,36 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
 .footer-links a:hover{color:var(--primary-light)}
 .footer-copy{font-size:.75rem;color:rgba(255,255,255,.3)}
 
+/* METRIC ACCENT */
+.metric-card:nth-child(2) .metric-icon,.metric-card:nth-child(4) .metric-icon{color:var(--cea-red)}
+.section-alt .section-label{color:var(--cea-red)}
+
+/* CHIFFRES DARK */
+.chiffres-dark{background:linear-gradient(135deg,#0a1628 0%,#122748 40%,#1C3D6E 100%);position:relative;overflow:hidden}
+.chiffres-dark::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 70% 50%,rgba(192,57,43,.06) 0%,transparent 50%)}
+.chiffres-dark .section-label{color:var(--cea-red-light)}
+.chiffres-dark .section-title{color:var(--white)}
+.chiffres-dark .metric-card{position:relative;z-index:1}
+
+/* CV DOWNLOAD */
+.cv-section{background:linear-gradient(135deg,#0a1628 0%,#122748 40%,#1C3D6E 100%);position:relative;overflow:hidden}
+.cv-section::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 30% 70%,rgba(192,57,43,.08) 0%,transparent 50%),
+             radial-gradient(circle at 70% 30%,rgba(74,144,217,.06) 0%,transparent 40%)}
+.cv-section .section-label{color:var(--cea-red-light)}
+.cv-section .section-title{color:var(--white)}
+.cv-section .section-desc{color:rgba(255,255,255,.65)}
+.cv-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.cv-download-btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--cea-red);color:var(--white);
+  padding:.9rem 2.2rem;border-radius:50px;text-decoration:none;font-weight:600;font-size:1rem;
+  transition:all .3s;box-shadow:0 4px 20px rgba(192,57,43,.3)}
+.cv-download-btn:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(192,57,43,.45);background:var(--cea-red-light)}
+.cv-contact-btn,.cv-linkedin-btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.25);
+  color:rgba(255,255,255,.75);padding:.85rem 1.8rem;border-radius:50px;text-decoration:none;font-weight:500;
+  font-size:.95rem;transition:all .3s}
+.cv-contact-btn:hover,.cv-linkedin-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:var(--white)}
+
 /* ANIMATIONS */
 .anim{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .anim.visible{opacity:1;transform:translateY(0)}
@@ -248,6 +279,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       <li><a href="#competences">Compétences</a></li>
       <li><a href="#chiffres">Chiffres clés</a></li>
       <li><a href="#technologies">Technologies</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -255,10 +287,10 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
 <!-- HERO -->
 <header class="hero" id="hero">
   <div class="hero-content">
-    <div class="hero-badge">Portfolio — BUT Science des Données</div>
+    <div class="hero-badge">Portfolio - BUT Science des Données</div>
     <h1>Clément <span>Mordenti</span></h1>
     <p class="hero-sub">Développeur Data & Intelligence Artificielle</p>
-    <p class="hero-sub2">Alternance CEA Grenoble — BUT SD, parcours VCOD — IUT2 de Grenoble &middot; 2025–2026</p>
+    <p class="hero-sub2">Alternance CEA Grenoble - BUT SD, parcours VCOD - IUT2 de Grenoble &middot; 2025–2026</p>
     <div class="hero-ctas">
       <a href="#projets" class="hero-cta"><i class="fas fa-arrow-down"></i> Découvrir mes projets</a>
       <a href="https://www.linkedin.com/in/cl%C3%A9ment-mordenti-954ab921b/" target="_blank" rel="noopener" class="hero-linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
@@ -285,7 +317,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
         <h3><i class="fas fa-id-card"></i> Informations</h3>
         <div class="context-item">
           <i class="fas fa-building"></i>
-          <div><strong>Entreprise</strong><span>CEA Grenoble — SBEM / DRT</span></div>
+          <div><strong>Entreprise</strong><span>CEA Grenoble - SBEM / DRT</span></div>
         </div>
         <div class="context-item">
           <i class="fas fa-graduation-cap"></i>
@@ -293,11 +325,11 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
         </div>
         <div class="context-item">
           <i class="fas fa-university"></i>
-          <div><strong>Établissement</strong><span>IUT2 de Grenoble — Université Grenoble Alpes</span></div>
+          <div><strong>Établissement</strong><span>IUT2 de Grenoble - Université Grenoble Alpes</span></div>
         </div>
         <div class="context-item">
           <i class="fas fa-calendar-alt"></i>
-          <div><strong>Période</strong><span>Septembre 2025 — Juillet 2026</span></div>
+          <div><strong>Période</strong><span>Septembre 2025 - Juillet 2026</span></div>
         </div>
         <div class="context-item">
           <i class="fas fa-sync-alt"></i>
@@ -305,7 +337,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
         </div>
         <div class="context-item">
           <i class="fas fa-user-tie"></i>
-          <div><strong>Rôle</strong><span>Développeur Data & IA — Autonomie complète</span></div>
+          <div><strong>Rôle</strong><span>Développeur Data & IA - Autonomie complète</span></div>
         </div>
       </div>
     </div>
@@ -320,7 +352,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       </div>
       <div class="quality">
         <i class="fas fa-shield-alt"></i>
-        <div><strong>Environnement contraint</strong><span>Sans GPU, sans cloud, réseau interne — souveraineté des données imposée</span></div>
+        <div><strong>Environnement contraint</strong><span>Sans GPU, sans cloud, réseau interne - souveraineté des données imposée</span></div>
       </div>
       <div class="quality">
         <i class="fas fa-lightbulb"></i>
@@ -344,28 +376,28 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
         <div class="parcours-date">Juin 2022</div>
         <h3>Baccalauréat général</h3>
         <div class="parcours-place">Lycée Marie Curie, Échirolles</div>
-        <div class="parcours-desc">Fondations en mathématiques et sciences, premiers pas vers le monde des données.</div>
+        <div class="parcours-desc">Spécialités scientifiques. Stage d'observation chez HP Inc (Eybens) - première immersion dans le milieu technologique.</div>
       </div>
       <div class="parcours-step">
         <div class="parcours-icon"><i class="fas fa-university"></i></div>
-        <div class="parcours-date">2022 — 2025</div>
+        <div class="parcours-date">2022 - 2026</div>
         <h3>BUT Science des Données</h3>
-        <div class="parcours-place">IUT2 de Grenoble — Parcours VCOD</div>
-        <div class="parcours-desc">Statistique, programmation Python/R, bases de données SQL, modélisation prédictive. DUT obtenu en 2025.</div>
+        <div class="parcours-place">IUT2 de Grenoble - Parcours VCOD</div>
+        <div class="parcours-desc">Python, R, SQL, statistique et modélisation prédictive. Délégué de classe. DUT obtenu en juillet 2025.</div>
       </div>
       <div class="parcours-step">
         <div class="parcours-icon"><i class="fas fa-cogs"></i></div>
-        <div class="parcours-date">Stage — 2<sup>e</sup> année</div>
-        <h3>Pipeline ETL — Imagidoc</h3>
+        <div class="parcours-date">Stage - 2<sup>e</sup> année</div>
+        <h3>Pipeline ETL - Imagidoc</h3>
         <div class="parcours-place">Imagidoc, Montbonnot</div>
-        <div class="parcours-desc">Développement d'un pipeline ETL automatisé : normalisation, structuration et extraction de données administratives.</div>
+        <div class="parcours-desc">Pipeline ETL complet : extraction, normalisation et structuration de données administratives. Première expérience en ingénierie de données appliquée.</div>
       </div>
       <div class="parcours-step">
         <div class="parcours-icon"><i class="fas fa-rocket"></i></div>
-        <div class="parcours-date">Sept. 2025 — Juil. 2026</div>
+        <div class="parcours-date">Sept. 2025 - Juil. 2026</div>
         <h3>Alternance CEA Grenoble</h3>
-        <div class="parcours-place">SBEM — Direction de la Recherche Technologique</div>
-        <div class="parcours-desc">Conception en autonomie de 3 outils IA/NLP pour la veille scientifique. Mission principale : assistant documentaire RAG.</div>
+        <div class="parcours-place">SBEM - Direction de la Recherche Technologique</div>
+        <div class="parcours-desc">3 outils IA/NLP conçus en autonomie complète. Mission élargie - 2 projets supplémentaires confiés suite aux résultats obtenus.</div>
       </div>
     </div>
   </div>
@@ -419,7 +451,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
         <div class="project-accent"></div>
         <div class="project-top">
           <div class="project-icon"><i class="fas fa-microscope"></i></div>
-          <div class="project-badge">Projet parallèle — 8 mois</div>
+          <div class="project-badge">Projet parallèle - 8 mois</div>
           <h3 class="project-title">RNSR Matcher</h3>
           <p class="project-desc">Pipeline de matching bibliométrique automatisé identifiant les structures de recherche françaises (RNSR) impliquées dans les publications et brevets énergétiques.</p>
         </div>
@@ -485,7 +517,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
 <section class="section section-alt" id="competences">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">BUT SD — Parcours VCOD — Semestre 6</div>
+      <div class="section-label">BUT SD - Parcours VCOD - Semestre 6</div>
       <h2 class="section-title">Compétences mobilisées</h2>
       <p class="section-desc">Les quatre compétences fondamentales du BUT Science des Données, toutes validées au niveau 3 à travers les trois projets développés.</p>
     </div>
@@ -494,7 +526,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       <div class="comp-card anim">
         <div class="comp-number">Compétence 1</div>
         <h3 class="comp-title">Traiter des données à des fins décisionnelles</h3>
-        <span class="comp-level">Niveau 3 — Données complexes</span>
+        <span class="comp-level">Niveau 3 - Données complexes</span>
         <p class="comp-desc">Conception de pipelines d'extraction avancés connectés à des API documentaires complexes. Parsing multi-format, expressions régulières pour harmoniser des requêtes, et intégration dans des environnements de stockage optimisés (FAISS, SQLite, cache JSON).</p>
         <div class="comp-projects">
           <span class="comp-project assistant">Assistant IA</span>
@@ -507,7 +539,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       <div class="comp-card anim anim-delay-1">
         <div class="comp-number">Compétence 2</div>
         <h3 class="comp-title">Analyser statistiquement les données</h3>
-        <span class="comp-level">Niveau 3 — Données complexes</span>
+        <span class="comp-level">Niveau 3 - Données complexes</span>
         <p class="comp-desc">Application de briques d'intelligence artificielle et de NLP avancé : architecture RAG combinée à des LLM, embeddings vectoriels, TF-IDF pour le matching bibliométrique, CrossEncoder pour le reranking, évaluation quantitative RAGAS.</p>
         <div class="comp-projects">
           <span class="comp-project assistant">Assistant IA</span>
@@ -519,7 +551,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       <div class="comp-card anim anim-delay-2">
         <div class="comp-number">Compétence 3</div>
         <h3 class="comp-title">Valoriser une production en contexte professionnel</h3>
-        <span class="comp-level">Niveau 3 — Valoriser en entreprise</span>
+        <span class="comp-level">Niveau 3 - Valoriser en entreprise</span>
         <p class="comp-desc">Création d'outils de veille directement exploitables par les décideurs. Restitution claire des résultats avec indicateurs de performance, argumentation devant un public de professionnels et accompagnement à l'adoption des outils.</p>
         <div class="comp-projects">
           <span class="comp-project assistant">Assistant IA</span>
@@ -530,9 +562,9 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
       </div>
 
       <div class="comp-card anim anim-delay-3">
-        <div class="comp-number">Compétence 4 — VCOD</div>
+        <div class="comp-number">Compétence 4 - VCOD</div>
         <h3 class="comp-title">Développer un outil décisionnel</h3>
-        <span class="comp-level">Niveau 3 — Déployer une solution</span>
+        <span class="comp-level">Niveau 3 - Déployer une solution</span>
         <p class="comp-desc">Orchestration de bout en bout de solutions d'aide à la décision : interfaces interactives (Streamlit, Tkinter), intégration automatisée de flux de données, déploiement robuste sur le réseau interne et maintien en condition opérationnelle.</p>
         <div class="comp-projects">
           <span class="comp-project assistant">Assistant IA</span>
@@ -547,7 +579,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
 </section>
 
 <!-- CHIFFRES CLES -->
-<section class="section" id="chiffres">
+<section class="section chiffres-dark" id="chiffres">
   <div class="container">
     <div class="section-header">
       <div class="section-label">En résumé</div>
@@ -579,7 +611,7 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
 </section>
 
 <!-- TECHNOLOGIES -->
-<section class="section" id="technologies">
+<section class="section section-alt" id="technologies">
   <div class="container">
     <div class="section-header">
       <div class="section-label">Stack technique</div>
@@ -666,11 +698,27 @@ footer{background:var(--primary-dark);color:rgba(255,255,255,.6);padding:3rem 2r
   </div>
 </section>
 
+<!-- CONTACT & CV -->
+<section class="section cv-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Télécharger mon CV</h2>
+      <p class="section-desc">Intéressé par mon profil ? Retrouvez l'ensemble de mon parcours et de mes compétences dans mon CV, ou contactez-moi directement.</p>
+    </div>
+    <div class="cv-actions anim">
+      <a href="CV_Mordenti_Clement.pdf" download class="cv-download-btn"><i class="fas fa-file-pdf"></i> Télécharger le CV</a>
+      <a href="mailto:clement.mordenti@gmail.com" class="cv-contact-btn"><i class="fas fa-envelope"></i> clement.mordenti@gmail.com</a>
+      <a href="https://www.linkedin.com/in/cl%C3%A9ment-mordenti-954ab921b/" target="_blank" rel="noopener" class="cv-linkedin-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="footer-name">Clément Mordenti</div>
-    <div class="footer-sub">BUT Science des Données — CEA Grenoble — 2025–2026</div>
+    <div class="footer-sub">BUT Science des Données - CEA Grenoble - 2025–2026</div>
     <div class="footer-links">
       <a href="mailto:clement.mordenti@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
       <a href="https://www.linkedin.com/in/cl%C3%A9ment-mordenti-954ab921b/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
